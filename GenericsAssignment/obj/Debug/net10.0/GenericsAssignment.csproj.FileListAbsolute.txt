@@ -1,0 +1,14 @@
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/bin/Debug/net10.0/GenericsAssignment
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/bin/Debug/net10.0/GenericsAssignment.deps.json
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/bin/Debug/net10.0/GenericsAssignment.runtimeconfig.json
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/bin/Debug/net10.0/GenericsAssignment.dll
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/bin/Debug/net10.0/GenericsAssignment.pdb
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.AssemblyInfoInputs.cache
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.AssemblyInfo.cs
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.csproj.CoreCompileInputs.cache
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.dll
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/refint/GenericsAssignment.dll
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.pdb
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/GenericsAssignment.genruntimeconfig.cache
+/home/haidy/RiderProjects/GenericsAssignment/GenericsAssignment/obj/Debug/net10.0/ref/GenericsAssignment.dll
